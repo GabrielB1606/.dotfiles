@@ -29,6 +29,84 @@
     }
   },
   "providers": {
+    "teamsoclo": {
+      "name": "TeamSoclo",
+      "package": "@opencode/ai/providers/anthropic-compatible",
+      "settings": {
+        "baseURL": "https://gpt.teamsoclo.site/v1",
+        "apiKey": "{file:~/.config/opencode/teamsoclo.key}"
+      },
+      "models": {
+        "claude-fable-5": {
+          "name": "Claude Fable 5",
+          "family": "claude-fable"
+        },
+        "claude-fable-5-1": {
+          "name": "Claude Fable 5.1",
+          "family": "claude-fable"
+        },
+        "claude-haiku-4-5": {
+          "name": "Claude Haiku 4.5",
+          "family": "claude-haiku"
+        },
+        "claude-haiku-4.5": {
+          "name": "Claude Haiku 4.5 (dotted alias)",
+          "family": "claude-haiku"
+        },
+        "claude-opus-4-6": {
+          "name": "Claude Opus 4.6",
+          "family": "claude-opus"
+        },
+        "claude-opus-4-8": {
+          "name": "Claude Opus 4.8",
+          "family": "claude-opus"
+        },
+        "claude-opus-4.6": {
+          "name": "Claude Opus 4.6 (dotted alias)",
+          "family": "claude-opus"
+        },
+        "claude-opus-4.7": {
+          "name": "Claude Opus 4.7",
+          "family": "claude-opus"
+        },
+        "claude-opus-4.8": {
+          "name": "Claude Opus 4.8 (dotted alias)",
+          "family": "claude-opus"
+        },
+        "claude-opus-5": {
+          "name": "Claude Opus 5",
+          "family": "claude-opus"
+        },
+        "claude-opus-5-5": {
+          "name": "Claude Opus 5.5",
+          "family": "claude-opus"
+        },
+        "claude-opus-5.5": {
+          "name": "Claude Opus 5.5 (dotted alias)",
+          "family": "claude-opus"
+        },
+        "claude-sonnet-4-6": {
+          "name": "Claude Sonnet 4.6",
+          "family": "claude-sonnet"
+        },
+        "claude-sonnet-4.6": {
+          "name": "Claude Sonnet 4.6 (dotted alias)",
+          "family": "claude-sonnet"
+        },
+        "claude-sonnet-5": {
+          "name": "Claude Sonnet 5",
+          "family": "claude-sonnet"
+        },
+        "claude-sonnet-5-5": {
+          "name": "Claude Sonnet 5.5",
+          "family": "claude-sonnet"
+        },
+        "claude-sonnet-5.5": {
+          "name": "Claude Sonnet 5.5 (dotted alias)",
+          "family": "claude-sonnet"
+        }
+      }
+    },
     "vibi": {
       "name": "Vibi",
       "env": [
@@ -682,6 +760,289 @@
           "limit": {
             "context": 1000000,
             "output": 131072
+          }
+        },
+        "gemini-4-argon": {
+          "name": "Gemini 4 Argon",
+          "family": "gemini",
+          "releaseDate": "2026-10-13",
+          "package": "@opencode/ai/providers/google",
+          "settings": {
+            "baseURL": "https://vibi.top/v1beta"
+          },
+          "capabilities": {
+            "tools": true,
+            "input": [
+              "text",
+              "image",
+              "video",
+              "audio",
+              "pdf"
+            ],
+            "output": [
+              "text"
+            ],
+            "temperature": false,
+            "reasoning": {
+              "supported": true,
+              "effort": [
+                "low",
+                "medium",
+                "high"
+              ]
+            }
+          },
+          "limit": {
+            "context": 1048576,
+            "output": 65536
+          }
+        },
+        "gemini-3.8-flash": {
+          "name": "Gemini 3.8 Flash",
+          "family": "gemini-flash",
+          "releaseDate": "2026-09-02",
+          "package": "@opencode/ai/providers/google",
+          "settings": {
+            "baseURL": "https://vibi.top/v1beta"
+          },
+          "capabilities": {
+            "tools": true,
+            "input": [
+              "text",
+              "image",
+              "video",
+              "audio",
+              "pdf"
+            ],
+            "output": [
+              "text"
+            ],
+            "temperature": true,
+            "reasoning": {
+              "supported": true,
+              "effort": [
+                "low",
+                "medium",
+                "high"
+              ]
+            }
+          },
+          "limit": {
+            "context": 1048576,
+            "output": 65536
+          }
+        },
+        "gemini-3.7-flash": {
+          "name": "Gemini 3.7 Flash",
+          "family": "gemini-flash",
+          "releaseDate": "2026-08-13",
+          "package": "@opencode/ai/providers/google",
+          "settings": {
+            "baseURL": "https://vibi.top/v1beta"
+          },
+          "capabilities": {
+            "tools": true,
+            "input": [
+              "text",
+              "image",
+              "video",
+              "audio",
+              "pdf"
+            ],
+            "output": [
+              "text"
+            ],
+            "temperature": true,
+            "reasoning": {
+              "supported": true,
+              "effort": [
+                "low",
+                "medium",
+                "high"
+              ]
+            }
+          },
+          "limit": {
+            "context": 1048576,
+            "output": 65536
+          }
+        },
+        "gemini-3.6-flash": {
+          "name": "Gemini 3.6 Flash",
+          "family": "gemini-flash",
+          "releaseDate": "2026-07-21",
+          "package": "@opencode/ai/providers/google",
+          "settings": {
+            "baseURL": "https://vibi.top/v1beta"
+          },
+          "capabilities": {
+            "tools": true,
+            "input": [
+              "text",
+              "image",
+              "video",
+              "audio",
+              "pdf"
+            ],
+            "output": [
+              "text"
+            ],
+            "temperature": true,
+            "reasoning": {
+              "supported": true,
+              "effort": [
+                "minimal",
+                "low",
+                "medium",
+                "high"
+              ]
+            }
+          },
+          "limit": {
+            "context": 1048576,
+            "output": 65536
+          }
+        },
+        "gemini-3.5-flash-lite": {
+          "name": "Gemini 3.5 Flash Lite",
+          "family": "gemini-flash-lite",
+          "releaseDate": "2026-07-21",
+          "package": "@opencode/ai/providers/google",
+          "settings": {
+            "baseURL": "https://vibi.top/v1beta"
+          },
+          "capabilities": {
+            "tools": true,
+            "input": [
+              "text",
+              "image",
+              "video",
+              "audio",
+              "pdf"
+            ],
+            "output": [
+              "text"
+            ],
+            "temperature": true,
+            "reasoning": {
+              "supported": true,
+              "effort": [
+                "minimal",
+                "low",
+                "medium",
+                "high"
+              ]
+            }
+          },
+          "limit": {
+            "context": 1048576,
+            "output": 65536
+          }
+        },
+        "gemini-3.1-pro-preview": {
+          "name": "Gemini 3.1 Pro Preview",
+          "family": "gemini-pro",
+          "releaseDate": "2026-02-19",
+          "package": "@opencode/ai/providers/google",
+          "settings": {
+            "baseURL": "https://vibi.top/v1beta"
+          },
+          "capabilities": {
+            "tools": true,
+            "input": [
+              "text",
+              "image",
+              "video",
+              "audio",
+              "pdf"
+            ],
+            "output": [
+              "text"
+            ],
+            "temperature": true,
+            "reasoning": {
+              "supported": true,
+              "effort": [
+                "low",
+                "medium",
+                "high"
+              ]
+            }
+          },
+          "limit": {
+            "context": 1048576,
+            "output": 65536
+          }
+        },
+        "gemini-3.1-flash": {
+          "name": "Gemini 3.1 Flash",
+          "family": "gemini-flash",
+          "releaseDate": "2026-05-07",
+          "package": "@opencode/ai/providers/google",
+          "settings": {
+            "baseURL": "https://vibi.top/v1beta"
+          },
+          "capabilities": {
+            "tools": true,
+            "input": [
+              "text",
+              "image",
+              "video",
+              "audio",
+              "pdf"
+            ],
+            "output": [
+              "text"
+            ],
+            "temperature": true,
+            "reasoning": {
+              "supported": true,
+              "effort": [
+                "minimal",
+                "low",
+                "medium",
+                "high"
+              ]
+            }
+          },
+          "limit": {
+            "context": 1048576,
+            "output": 65536
+          }
+        },
+        "gemini-2.5-flash": {
+          "name": "Gemini 2.5 Flash",
+          "family": "gemini-flash",
+          "releaseDate": "2025-06-17",
+          "package": "@opencode/ai/providers/google",
+          "settings": {
+            "baseURL": "https://vibi.top/v1beta"
+          },
+          "capabilities": {
+            "tools": true,
+            "input": [
+              "text",
+              "image",
+              "audio",
+              "video",
+              "pdf"
+            ],
+            "output": [
+              "text"
+            ],
+            "temperature": true,
+            "reasoning": {
+              "supported": true,
+              "toggle": true,
+              "budget": {
+                "min": 0,
+                "max": 24576
+              }
+            }
+          },
+          "limit": {
+            "context": 1048576,
+            "output": 65536
           }
         }
       }

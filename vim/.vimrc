@@ -8,6 +8,8 @@ set signcolumn=yes
 set hidden
 set mouse=a
 set termguicolors
+set background=dark
+colorscheme olive-crt
 set ignorecase smartcase
 set incsearch hlsearch
 set splitbelow splitright
